@@ -3,14 +3,14 @@
     "level": "critical",
     "id": "security-2026-12-email-social-login-account-takeover",
     "title": "Critical hotfix: Email + Social Login account takeover",
-    "body": "We found a critical vulnerability in Wasp that might let an attacker log in as other users of your app. It affects apps on Wasp 0.13.0 or newer that have both the `email` auth method and at least one social auth method enabled. Hotfixes for Wasp versions 0.16 and 0.20-0.26 are available. Please upgrade as soon as possible. Details and mitigation: https://wasp-lang.notion.site/43218a74854c8012a429cc321c1e209a",
+    "body": "We found a critical vulnerability in Wasp that might let an attacker log in as other users of your app. It affects apps on Wasp 0.13.0 or newer that have both the `email` auth method and at least one social auth method enabled. Hotfixes for Wasp versions 0.16 and 0.20-0.26 are available. Please upgrade as soon as possible. Details and mitigation: https://wasp.sh/blog/2026/12/17/auth-security-incident#account-takeover-through-unbound-jwts. Advisory: https://github.com/wasp-lang/wasp/security/advisories/GHSA-xpfx-m9jf-3jp6",
     "publishedAt": "2026-12-14T10:32:11.000Z"
   },
   {
     "level": "critical",
     "id": "security-2026-12-automatic-crud-session-forgery",
     "title": "Critical hotfix: account takeover via automatic CRUD",
-    "body": "We found a critical vulnerability in Wasp's automatic CRUD feature that might let an attacker log in as other users of your app. It affects apps on Wasp 0.11.0 or newer that use CRUD. Hotfixes for Wasp versions 0.16 and 0.20-0.26 are available. Please upgrade as soon as possible. Details and mitigation: https://wasp-lang.notion.site/43218a74854c8082ac16e980606f17bc",
+    "body": "We found a critical vulnerability in Wasp's automatic CRUD feature that might let an attacker log in as other users of your app. It affects apps on Wasp 0.11.0 or newer that use CRUD. Hotfixes for Wasp versions 0.16 and 0.20-0.26 are available. Please upgrade as soon as possible. Details and mitigation: https://wasp.sh/blog/2026/12/17/auth-security-incident#session-forgery-via-nested-writes-in-automatic-crud. Advisory: https://github.com/wasp-lang/wasp/security/advisories/GHSA-jrgr-h4w3-5jx5",
     "publishedAt": "2026-12-14T10:32:10.000Z"
   },
   {
